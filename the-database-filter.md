@@ -1,4 +1,5 @@
-# General information
+# Filters
+## General information
 The filters are built upon the custom taxonomies provided by Hugo.
 
 ## How to add taxonomies
