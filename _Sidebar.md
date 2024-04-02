@@ -1,9 +1,9 @@
-# General information
-## [Home](./)
+## General information
+### [Home](./)
 
-# The database
-## [Intro](./the-database-intro)
+## The database
+### [Intro](./the-database-intro)
 ## [Filters](./the-database-filter)
 
-# The website
-## [Intro](./the-website-intro)
+## The website
+### [Intro](./the-website-intro)
