@@ -1,6 +1,6 @@
 ## General information
 ### [Home](./)
-### [How to use the wiki](./Home-How-to-read-the-wiki)
+### [How to use the wiki](./Home-How-to-use-the-wiki)
 
 ## The database
 ### [Intro](./the-database-intro)
