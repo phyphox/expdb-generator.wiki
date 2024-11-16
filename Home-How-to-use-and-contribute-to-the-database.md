@@ -24,7 +24,26 @@ First of all we are extremely glad for every bit of help. Thank you very much! T
 
 - You can add language support. This includes the website on its own and the ressources. We use a translation management system, so you can easily work together with others.
 - You can create new instructions, worksheets, etc. Please refer to the [standards]() and given examples.
-- You can contribute to the website's code.
 - You can give feedback and input for improvement on anything related to the database.
+
+We advise you to write to [contact@phyphox.org](contact@phyphox.org) before doing any work. We can help you with any questions, give detailed insight, tips and much more.
+
+## The website
+
+The website uses:
+- [Hugo](https://gohugo.io) for the creation of the website
+- [Pandoc](https://pandoc.org/) to export the Markdown code to other formats, namely `.pdf, .tex, .odt, .docx, .html`
+
+The structure of the database is built upon the Hugo basis: 
+- The heart of the project is stored under `config/`, `layouts/`, `assets/` & `i18n/`
+  - The appearance, functionality and language support are to be found here
+- The soul of the project is stored unter `content/` 
+  - Each language has its own directory
+  - Here you can find the Markdown files and multimedia files used in the ressources
+  - The Pandoc output is stored here as well
+- The idea of the project is stored under `archetypes/`
+  - these are the basis of the ressources
+
+If you want and can contribute, you are welcome to!
 
 We advise you to write to [contact@phyphox.org](contact@phyphox.org) before doing any work. We can help you with any questions, give detailed insight, tips and much more.
