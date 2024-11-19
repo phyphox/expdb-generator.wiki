@@ -1,5 +1,8 @@
 # Introduction
 
+Our main goal is to deliver well-crafted, openly available and easy to edit teaching ressources. To achieve this, we created a few rules and guidelines and some restrictions on the technical side. 
+
+## Background
 We are very excited that you want to learn more on how to create and style resources for the database.
 
 To create useful resources, we conducted interviews and surveys among German teachers.[^1] The results showed a great need for four basic types of resources:
