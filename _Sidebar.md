@@ -6,6 +6,7 @@
 ## Creating Resources
 ### [Intro](./Resources-Intro)
 ### [Archetypes](./Resources-Archetypes)
+### [Accessibility](./Resources-Accessibility)
 
 ## Behind the Scenes
 ### [Intro](./Backend-Intro)
