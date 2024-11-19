@@ -1,4 +1,4 @@
-## General information
+## General Information
 ### [Home](./)
 ### [How to use the wiki](./Home-How-to-use-the-wiki)
 ### [How to use the database](./Home-How-to-use-the-database)
