@@ -15,7 +15,7 @@ The project uses GitHub's wiki function. It is not the most powerful tool, but i
 
 GitHub offers to edit the entries online. Alternatively, you can clone the wiki locally and work offline. Since you probably won't have permission to push and edit to the repository, you will most likely need to clone the wiki. Below the sidebar is a link to do that. 
 
-All content is written in Markdown, you can find a good tutorial [here](https://www.markdownguide.org/getting-started/). Please be aware that if you write a new page it will not automatically show up in the sidebar. You need to edit `_sidebar.md` to include your page. To keep the structure you should follow the used naming convention, where each 'subfolder'/'chapter'/'section' starts capitalized: 
+All content is written in Markdown, you can find a good tutorial [here](https://www.markdownguide.org/getting-started/). Please be aware that if you write a new page it will not automatically show up in the sidebar. You need to edit `_sidebar.md` to include your page. To keep the structure you should follow the used naming convention, where each 'chapter'/'section' starts capitalized: 
 `Section name Title of your page`.
 To have it show up in the sidebar, you then need to link to the page by replacing all spaces with dashes. The sidebar shows several examples.
 
