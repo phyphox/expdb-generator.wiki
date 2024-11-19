@@ -19,6 +19,7 @@ Obviously, not everything works in every setting, so don't worry if you're not i
 
 Regardless of the type, our intention is to deliver these ressources to everyone interested. Thus we decided early on to
 
+- offer only Open Educational Resources
 - offer a variety of file formats
 - offer language support
 - care about accessibility
