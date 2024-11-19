@@ -8,7 +8,7 @@ The beginner-friendliest way is to just copy an archetype file to where you want
 ### Using Git & the Bash
 A more sophisticated approach would be to use a Bash command line. If you're running Linux or Apple as your Operating System, you already got that. If you use Windows, you can use the Windows-Subsystem for Linux [WSL](https://learn.microsoft.com/en-us/windows/wsl/install). 
 
-By forking [this](../) repository, you can test how your results look on the website and in the created files. A detailed explanation on how to fork a repository can be found the in the [GitHub Documentation](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo).
+By forking [this](../) repository, you can test how your results look on the website and as Word, LaTeX, etc. files. In the GitHub Documentation you can find a detailes explanation on [how to fork a repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo).
 
 You can then use the Bash command line to invoke Hugo to create a new file based on the archetypes. 
 
@@ -18,7 +18,7 @@ You can then use the Bash command line to invoke Hugo to create a new file based
 >
 > `-k` is short for `--kind` and is set to determine which archetype you want. Here, we want the English archetype for worksheets.
 >
-> Lastly, we set the path where to find the worksheet. `content/` is **always** necessary, as is the language code (`en/`, use the [code](https://en.wikipedia.org/wiki/IETF_language_tag#List_of_common_primary_language_subtags) for the language you're writing in) and the English plural of the type of resource (`worksheets/`). Create a folder (`my_test/`, you can name that however you want) and name your worksheet file (`my-test-worksheet.md`). Hugo will use your filename to automatically set the title by replacing the dashes with spaces and capitalize all first letters: `# My Test Worksheet` (you can change that manually).
+> Lastly, we set the path where to find the worksheet. `content/` is **always** necessary, as is the language code (`en/`, use the [language code](https://en.wikipedia.org/wiki/IETF_language_tag#List_of_common_primary_language_subtags) you're writing in) and the English plural of the type of resource (`worksheets/`). Create a folder (`my_test/`, you can name that however you want) and name your worksheet file (`my-test-worksheet.md`). Hugo will use your filename to automatically set the title by replacing the dashes with spaces and capitalize all first letters: `# My Test Worksheet` (you can change that manually).
 
 When you're done, you can run the website locally by calling `hugo server` in the command line and visiting `localhost:1313` in your web browser.
 If you want to see how you resources look like as pdf, LaTeX and more, you can run `pandoc.sh` in the base repository directory with the path of your files.
