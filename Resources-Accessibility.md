@@ -1,0 +1,26 @@
+# Accessibility
+
+>[!TIP]
+> The Harvard University has a great [short guide to accessible content creation](https://accessibility.huit.harvard.edu/content-creator-essentials).
+
+When creating new resources, keep in mind that you never know who wants to use your creations. As a quick overview to this specific database, read the following list. Consider them a challenge to create awesome resources:
+
+- Well done typesetting 
+  - helps everyone to quickly grasp your information 
+  - improves the experience on screen readers 
+- Convey information in multiple ways, e. g.
+  - underline colored text
+  - When drawing magnets, additionaly to red & green coloring, write `N` and `S` in white on them
+    - bonus: the magnets are well defined on a b/w print
+- Use high contrast with respect to colorblindness. You can use this [colorblindness simulation tool](https://davidmathlogic.com/colorblind) to check predefined palettes and test your own. For example:
+  > `#FF7E22`, hex code of the phyphox-orange
+  >
+  > `#99DAD6`, a light blue
+  >  
+  > `#875B92`, a saturated purple
+- Use alternative descriptions (alt) for your images, as required by our project. 
+  - See this [guide for good alt-texts](https://accessibility.huit.harvard.edu/describe-content-images)
+- If you create a video, a well-written script 
+  - makes captions easy
+  - needs only a few adjustements to be a great transcript, written and as a podcast
+- Consider how to decrease barriers in experiments
