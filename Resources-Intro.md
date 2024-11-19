@@ -2,11 +2,10 @@
 
 Read this chapter if you're interested in the ideas behind/the development of the teaching resources in the style used in our database.
 
+We are very excited that you want to learn more on how to create and style resources for the database.
 Our main goal is to deliver well-crafted, openly available and easy to edit teaching resources. To achieve this, we created a few rules and guidelines and some restrictions on the technical side. 
 
 ## Background
-We are very excited that you want to learn more on how to create and style resources for the database.
-
 To create useful resources, we conducted interviews and surveys among physics teachers in Germany.[^1] The results show a great need for four basic types of resources:
 
 1. Instructions for experiments
