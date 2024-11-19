@@ -23,7 +23,7 @@ To have it show up in the sidebar, you then need to link to the page by replacin
 > 
 > The link in the `_sidebar.md` reads as `[How to use the wiki](./Home-How-to-use-the-wiki)`.
 
-You can then set the 'Title of your page' as the level 1 heading directly at the beginning of your file. Here you can choose the capitalization freely: `# Title of Your Page`
+Next, directly at the beginning of your file, set the title of your page as the level 1 heading. Here you can choose the capitalization freely: `# Title of Your Page`
 
 > The header for this page is `# How to use the wiki`. 
 
