@@ -1,11 +1,13 @@
 # Introduction
 
-Our main goal is to deliver well-crafted, openly available and easy to edit teaching ressources. To achieve this, we created a few rules and guidelines and some restrictions on the technical side. 
+Read this chapter if you're interested in the ideas behind/the development of the teaching resources in the style used in our database.
+
+Our main goal is to deliver well-crafted, openly available and easy to edit teaching resources. To achieve this, we created a few rules and guidelines and some restrictions on the technical side. 
 
 ## Background
 We are very excited that you want to learn more on how to create and style resources for the database.
 
-To create useful resources, we conducted interviews and surveys among German teachers.[^1] The results showed a great need for four basic types of resources:
+To create useful resources, we conducted interviews and surveys among physics teachers in Germany.[^1] The results show a great need for four basic types of resources:
 
 1. Instructions for experiments
 2. Assignment sheets
@@ -21,7 +23,7 @@ Regardless of the type, our intention is to deliver these ressources to everyone
 - offer language support
 - care about accessibility
 
-This leads to the confinement that we work with Markdown. This is a way to represent text and a limited amount of multimedia in a WYSIWYM[^2] style which is easy to work with.
+This leads to the confinement that we work with Markdown. This is a way to represent text and a limited amount of multimedia in a WYSIWYM[^2] style, while being easy to work with. Read the next section to learn more about the specifics.
 
 [^1]: Marcel Kaiser, *Anforderungsanalyse und Implementierung einer Datenbank für phyphox-Experimente*, bachelor thesis, 2024, Aachen
 
