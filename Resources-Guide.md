@@ -1,15 +1,15 @@
 # Guide to great resources
 
-Our intention is to deliver ressources for teaching and learning about physics to everyone interested. Thus we decided early on to
+Our intention is to deliver useful resources for teaching and learning about physics to everyone interested. Thus we decided early on to
 
 - offer only Open Educational Resources
 - offer a variety of file formats
 - offer language support
 - care about [accessibility](./Resources-Accessibility)
 
-To create truly useful resources, we further created guidelines. These are based on a study we conducted.[^1] [See below](#sec-research) for more information. Skipping the details now, for all static resources (basically everything excluding videos, audio and interactive) it is best to 
+To create truly meaningful resources, we further created guidelines. These are based on a study we conducted.[^1] [See below](#sec-research) for more information. Skipping the details now, for all static resources (basically everything excluding videos, audio and interactive) it is best to 
 
-- focus on the creation of figures refer to the [figure guide](./Resources-Figures)
+- focus on the creation of figures
 - keep text short and concise
 - have different degrees of difficulty with at least one rather hard level
 - refer to our [comment guide](./Resources-Comment)
