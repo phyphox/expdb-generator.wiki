@@ -7,6 +7,8 @@
 ### [Intro](./Resources-Intro)
 ### [Archetypes](./Resources-Archetypes)
 ### [Accessibility](./Resources-Accessibility)
+### [Figures](./Resources-Figures)
+### [Comments](./Resources-Comments)
 
 ## Behind the Scenes
 ### [Intro](./Backend-Intro)
