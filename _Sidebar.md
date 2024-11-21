@@ -5,6 +5,7 @@
 
 ## Creating Resources
 ### [Intro](./Resources-Intro)
+### [Background & Guide](./Resources-Guide)
 ### [Archetypes](./Resources-Archetypes)
 ### [Accessibility](./Resources-Accessibility)
 ### [Figures](./Resources-Figures)
