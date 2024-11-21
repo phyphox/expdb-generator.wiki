@@ -22,8 +22,10 @@ You can then use the Bash command line to invoke Hugo to create a new file based
 
 When you're done, you can run the website locally by calling `hugo server` in the command line and visiting `localhost:1313` in your web browser.
 
-If you want to see how you resources look like as pdf, LaTeX and more, you can run either push to your fork (triggering the GitHub Action `conditional_convert_via_pandoc`) or run the `pandoc.sh` script in the base repository directory locally, with the path+name of your files.
+If you want to see how your resources look like as Word, LaTeX, etc. files, you can either 
+- push to your fork (triggering the GitHub Action `conditional_convert_via_pandoc`) 
+or 
+- run the `pandoc.sh` script in the base repository directory locally, with the path+name of your files.
+  > `~$ bash pandoc.sh "content/en/worksheets/my_test/my-test-worksheet.md content/fr/instructions/mon_test/mon-test-de-l'instruction.md"`
 
-> `~$ bash pandoc.sh "content/en/worksheets/my_test/my-test-worksheet.md content/fr/instructions/mon_test/mon-test-de-l'instruction.md"`
-
-> A second file (`mon-test-de-l'instruction.md`) is added in this example to show how to list multiple files at once, and how to write the file path for non-english languages.
+  > A second file (`mon-test-de-l'instruction.md`) is added in this example to show how to list multiple files at once, and how to write the file path for non-english languages.
