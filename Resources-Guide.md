@@ -7,7 +7,7 @@ Our intention is to deliver useful resources for teaching and learning about phy
 - offer language support
 - care about [accessibility](./Resources-Accessibility)
 
-To create truly meaningful resources, we further created guidelines. These are based on a study we conducted.[^1] [See below](#sec-research) for more information. Skipping the details now, for all static resources (basically everything excluding videos, audio and interactive) it is best to 
+To create truly meaningful resources, we are developing guidelines. These are based on a study we conducted (still ongoing).[^1] See below for more information. Skipping the details now, for all static resources (basically everything excluding videos, audio and interactive) it is best to 
 
 - focus on the creation of figures
 - keep text short and concise
@@ -16,8 +16,8 @@ To create truly meaningful resources, we further created guidelines. These are b
 
 To keep a somewhat similiar style along the resources and to keep maintenance easy, we confined to work with Markdown. This is a way to represent text and a limited amount of multimedia in a WYSIWYM[^2] style, while being easy to work with. A [quick intro](Resources-Markdown-example) can be found in the next chapters.
 
-## Research & Reasons {#sec-research}
-The study was conducted among ~30 teachers in Germany. Most of them teach at the Gymnasium (think of it as an American middle- and highschool in one). This wiki contains only a very short summary. You can find a lot more details and figures in the source linked below (Feel free to use deepl to get a tranlation).
+## Research & Reasons
+The study was conducted among teachers in Germany (around 30 as time of writing). Most of them teach at the Gymnasium (think of it as an American middle- and highschool in one). This wiki contains only a very short summary. You can find a lot more details and figures in the source linked below (Feel free to use deepl to get a tranlation).
 
 The study showed that a lot of teachers look online for resources for their classes. Especially phyphox with its numerous possibilities is considered a great tool, but having too few resources available to have an appropriate impact.
 
