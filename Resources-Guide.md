@@ -17,7 +17,7 @@ To create truly meaningful resources, we further created guidelines. These are b
 To keep a somewhat similiar style along the resources and to keep maintenance easy, we confined to work with Markdown. This is a way to represent text and a limited amount of multimedia in a WYSIWYM[^2] style, while being easy to work with. A [quick intro](Resources-Markdown-example) can be found in the next chapters.
 
 ## Research & Reasons {#sec-research}
-The study was conducted among ~30 teachers in Germany. Most of them teach at the Gymnasium (think of it as an American middle- and highschool in one).
+The study was conducted among ~30 teachers in Germany. Most of them teach at the Gymnasium (think of it as an American middle- and highschool in one). This wiki contains only a very short summary. You can find a lot more details and figures in the source linked below (Feel free to use deepl to get a tranlation).
 
 The study showed that a lot of teachers look online for resources for their classes. Especially phyphox with its numerous possibilities is considered a great tool, but having too few resources available to have an appropriate impact.
 
@@ -39,6 +39,6 @@ Generally speaking, the resources developed for this database are a bit differen
 
 ---
 
-[^1]: Marcel Kaiser, *Anforderungsanalyse und Implementierung einer Datenbank für phyphox-Experimente*, bachelor thesis, 2024, Aachen
+[^1]: Marcel Kaiser, *Anforderungsanalyse und Implementierung einer Datenbank für phyphox-Experimente*, bachelor thesis (in German), 2024, Aachen
 
 [^2]: *What You See Is What You Mean* ([WYSIWYM](https://en.wikipedia.org/wiki/WYSIWYM)) refers to a way of writing text on a computer. It means that you write code-like, and the computer uses a style sheet to turn that into the document you are goint to see. For example in Markdown, *italics* is written like this: `*italics*`.
