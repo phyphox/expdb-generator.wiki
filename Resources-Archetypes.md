@@ -21,7 +21,8 @@ You can then use the Bash command line to invoke Hugo to create a new file based
 > Lastly, we set the path where to find the worksheet. `content/` is **always** necessary, as is the language code (`en/`, use the [language code](https://en.wikipedia.org/wiki/IETF_language_tag#List_of_common_primary_language_subtags) you're writing in) and the English plural of the type of resource (`worksheets/`). Create a folder (`my_test/`, you can name that however you want) and name your worksheet file (`my-test-worksheet.md`). Hugo will use your filename to automatically set the title by replacing the dashes with spaces and capitalize all first letters: `# My Test Worksheet` (you can change that manually).
 
 When you're done, you can run the website locally by calling `hugo server` in the command line and visiting `localhost:1313` in your web browser.
-If you want to see how you resources look like as pdf, LaTeX and more, you can run `pandoc.sh` in the base repository directory with the path of your files.
+
+If you want to see how you resources look like as pdf, LaTeX and more, you can run either push to your fork (triggering the GitHub Action `conditional_convert_via_pandoc`) or run the `pandoc.sh` script in the base repository directory locally, with the path+name of your files.
 
 > `~$ bash pandoc.sh "content/en/worksheets/my_test/my-test-worksheet.md content/fr/instructions/mon_test/mon-test-de-l'instruction.md"`
 
