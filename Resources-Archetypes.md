@@ -2,6 +2,10 @@
 ## What & Where
 We use archtypes, which means base files. In these you can find a to-do list, resulting from our study among teachers. The idea for these archetypes is taken from Hugo, the framework used to create the website (read more on that in chapter [Behind the Scenes](./Backend-Intro)). The archetype files are stored in the repository under [archetypes/](../tree/main/archetypes). 
 
+For more information on how to fill them out refer to the
+- [Frontmatter Guide](./Resources-Frontmatter)
+- [Body Guide](./Resources-Body)
+
 ## How to use them
 The beginner-friendliest way is to just copy an archetype file to where you want to work on it and start doing that. 
 
