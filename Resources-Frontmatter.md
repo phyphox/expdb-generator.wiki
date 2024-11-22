@@ -1,6 +1,6 @@
 # The Frontmatter
 
-The Frontmatter is used to save meta-data and get an overview on the website. As an example we take the frontmatter of the `en/default.md` archetype. It is written in [YAML](https://en.wikipedia.org/wiki/YAML). This means, everything following `#` is comment (until a new line starts). The computer doesn't care about it, it is written just for you.
+The Frontmatter is used to save meta-data and get an overview on the website. As an example we take the frontmatter of the [`en/default.md`](../blob/main/archetypes/en/default.md) archetype. It is written in [YAML](https://en.wikipedia.org/wiki/YAML). This means, everything following `#` is comment (until a new line starts). The computer doesn't care about it, it is written just for you.
 
 ## default.md
 ```yaml
@@ -34,7 +34,10 @@ sensors:  # used by phyphox. Remove those which are not used
   - 'Current'
   - 'Speaker'
 levels: ['0', '1', '2a', '2b', '3', '6', '7']  # see doc for explanation. Remove everything else
-video: ['no', 'English', 'Localized', 'Silent'] # choose accordingly
+video: # remove all which are not available
+  - 'English'
+  - 'Localized'
+  - 'Silent'
 requiredMaterials:
   - 'Smartphone only'
   - 'Household items'
