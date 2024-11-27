@@ -12,7 +12,7 @@ To create truly meaningful resources, we are developing guidelines. These are ba
 - focus on the creation of figures
 - keep text short and concise
 - have different degrees of difficulty with at least one rather hard level
-- refer to our [comment guide](./Resources-Comment)
+- refer to our [comment guide](./Resources-Comments)
 
 To keep a somewhat similiar style along the resources and to keep maintenance easy, we confined to work with Markdown. This is a way to represent text and a limited amount of multimedia in a WYSIWYM[^2] style, while being easy to work with. A [quick intro](Resources-Markdown-example) can be found in the next chapters.
 
