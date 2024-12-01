@@ -114,13 +114,13 @@ $$
 ```
 Alternatively, you can use `$$` at the start and end of it.
 
-```markdown
+````markdown
 ```python
 import numpy as np
 
 is_it_awesome = True
 ```
-```
+````
 You can write multiline code (starting and ending with three backticks on a newline) and have it colored (for common programming languages). Just write the name of the language after the first backticks, no space.
 
 ```markdown
